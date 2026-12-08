@@ -1,0 +1,12 @@
+.git
+.github
+.env
+.env.*
+!.env.example
+*.test
+*.out
+coverage*
+bin/
+/tasks-api
+Dockerfile
+.dockerignore

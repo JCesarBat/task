@@ -1,0 +1,21 @@
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# go.sum no se versiona: Dockerfile y CI ejecutan `go mod tidy` (igual que otros servicios del equipo).
+go.sum
+
+# Binarios y artefactos
+/tasks-api/tasks-api
+bin/
+*.test
+*.out
+coverage*
+
+# Editores / SO
+.idea/
+.vscode/
+.DS_Store
